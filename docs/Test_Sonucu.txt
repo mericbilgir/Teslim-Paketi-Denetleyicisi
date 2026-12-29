@@ -1,0 +1,16 @@
+BAŞARILI: Singleton tek örnek
+BAŞARILI: Eksik Java kaynak dosyası
+BAŞARILI: Geçerli Java projesi
+BAŞARILI: Gereksiz boş klasör
+BAŞARILI: Command tekrar ve güncel Singleton ayarı
+BAŞARILI: Tekrar denetimde güncel sonuç
+BAŞARILI: Web Strategy eksik görsel
+BAŞARILI: Klasör ve ZIP Adapter eş sonuç
+BAŞARILI: Composite toplam boyut eşitliği
+BAŞARILI: Iterator alt klasör filtresi
+BAŞARILI: Iterator HTML filtresi
+BAŞARILI: Facade ve Factory Method TXT/HTML
+BAŞARILI: Denetim hatasında rapor oluşturulmaz
+BAŞARILI: Kaynak paket değiştirilmez
+BAŞARILI: Mevcut rapor üzerine yazılmaz
+Toplam: 15 kontrol başarılı.
